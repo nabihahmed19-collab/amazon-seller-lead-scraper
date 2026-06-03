@@ -1,4 +1,4 @@
-# 🔍 Amazon Seller Lead Scraper
+#  Amazon Seller Lead Scraper generics 
 
 ![Python](https://img.shields.io/badge/Python-3.8+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-Automation-43B02A?style=flat-square&logo=selenium&logoColor=white)
