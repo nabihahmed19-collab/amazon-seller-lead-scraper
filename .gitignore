@@ -1,0 +1,16 @@
+# PyInstaller
+dist/
+build/
+*.spec
+
+# App data
+settings.json
+history.json
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
